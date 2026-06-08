@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Memory store files (FAISS index + JSON — generated at runtime)
+**/memory_store/
+**/cloud_cfo_session/
+*.faiss
+*.json
+
+# Environment variables / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Kiro internal
+.kiro/
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db

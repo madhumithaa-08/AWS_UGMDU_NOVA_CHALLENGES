@@ -1,0 +1,11 @@
+# Core Strands SDK
+strands-agents
+strands-agents[ollama]
+strands-agents-tools
+
+# Vector store for memory (Challenge 3 & 4)
+faiss-cpu
+mem0ai
+
+# HTTP client for weather tool (Challenge 2 & 4)
+requests
